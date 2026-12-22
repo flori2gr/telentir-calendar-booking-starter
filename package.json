@@ -1,0 +1,19 @@
+{
+  "name": "telentir-calendar-booking-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A TypeScript reference for safe calendar workflow boundaries around Telentir voice agents.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "start": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
